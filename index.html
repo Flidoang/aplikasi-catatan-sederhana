@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Pencatatan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-container">
+        <h1>Catatan Sederhana</h1>
+        
+        <form id="form-catatan">
+            <input type="hidden" id="input-id-catatan">
+            <input type="text" id="input-judul" placeholder="Judul Catatan..." required>
+            <textarea id="input-isi" placeholder="Isi catatan..." required></textarea>
+            <button type="submit">Simpan Catatan</button>
+        </form>
+
+        <div id="daftar-catatan" class="catatan-container">
+            </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
